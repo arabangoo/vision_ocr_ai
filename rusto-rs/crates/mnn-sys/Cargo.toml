@@ -1,0 +1,25 @@
+[package]
+name = "rusto-mnn-sys"
+version = "0.1.2"
+edition = "2021"
+description = "Low-level FFI bindings to MNN library"
+license = "MIT"
+
+[dependencies]
+
+[build-dependencies]
+bindgen = "0.70"
+cc = "1.0"
+cmake = "0.1"
+walkdir = "2.5.0"
+
+[features]
+default = []
+metal = []
+coreml = []
+opencl = []
+vulkan = []
+cuda = []
+nnapi = []
+hiai = []
+qnn = []
